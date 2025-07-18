@@ -8,7 +8,7 @@ const express = require('express');
 const { authRouter, userRouter, recipeRouter, followRouter, favoriteRouter, reviewRouter, activityRouter, collectionRouter, adminRouter, passwordRouter } = require('./routes');
 const { logIncomingRequests } = require('./middlewares/requests');
 const app = express();
-const PORT = process.env.PORT;
+const PORT = process.env.PORT || 4011;
 
 app.use(logIncomingRequests);
 app.use(express.urlencoded({ extended: true }));
@@ -29,6 +29,7 @@ app.use('/api/activity', activityRouter);
 app.use('/api/admin', adminRouter);
 app.use('/api/activity', activityRouter);
 app.use('/api/password', passwordRouter);
+
 
 sequelize.sync({ alter : true }) 
   .then(() => {

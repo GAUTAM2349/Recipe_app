@@ -9,12 +9,8 @@ const {
 
 
 router.post('/', usersOnly, addFavorite);
-
-
-router.delete('/:recipeId', usersOnly, removeFavorite);
-
-
 router.get('/', usersOnly, getUserFavorites);
+router.delete('/:recipeId', usersOnly, removeFavorite);
 
 
 

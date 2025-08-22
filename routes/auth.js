@@ -5,8 +5,8 @@ const router = express.Router();
 
 
 // Public routes
-router.post('/register', (req,res,next)=>{ console.log("came inside route"); next();} ,register);
-router.post('/login', (req,res,next)=>{ console.log("came inside route"); next();} ,login);
+router.post('/register' ,register);
+router.post('/login' ,login);
 
 
 module.exports = router;

@@ -11,3 +11,15 @@ const Review = sequelize.define('review', {
 });
 
 module.exports = Review;
+
+
+// const createQuery = `
+//   CREATE TABLE IF NOT EXIST reviews(
+//     "user_id" INTEGER NOT NULL,
+//     "recipe_id" INTEGER NOT NULL,
+//     rating INTEGER CHECK (rating >= 1 AND rating <= 5),
+//     comment TEXT,
+//     "created_at" TIMESTAMP DEFAULT NOW(),
+//     CONSTRAINT "user_id" FOREIGN KEY 
+//   )
+// `;

@@ -9,15 +9,14 @@ const {
 } = require('../controllers/follow');
 
 
-router.post('/:id', auth, followUser);
 
-
-router.delete('/:userId', auth, unfollowUser);
 
 
 router.get('/followers', auth, getFollowers);
-
 router.get('/following', auth, getFollowing);
+
+router.post('/:id', auth, followUser);
+router.delete('/:userId', auth, unfollowUser);
 
 
 module.exports = router;

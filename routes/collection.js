@@ -7,6 +7,7 @@ const usersOnly = require('../middlewares/usersOnly');
 router.post('/', authenticate, createCollection);
 router.get('/', authenticate, getMyCollections);
 router.post('/add-recipe', authenticate, addRecipeToCollections);
+
 router.delete('/:collectionId', authenticate, deleteCollection);
 router.get('/get-collection-recipes/:collectionId',authenticate, getRecipesInCollection);
 router.delete('/delete-collection-recipe/:collectionId/:recipeId',usersOnly, removeRecipeFromCollection);
